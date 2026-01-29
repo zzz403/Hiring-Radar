@@ -1,0 +1,47 @@
+# Company configurations for job monitoring
+# Each company needs:
+#   - name: Display name
+#   - slug: ATS identifier (e.g., company's Greenhouse board name)
+#   - ats: ATS type (greenhouse, lever, ashby, workday)
+
+companies:
+  # Example Greenhouse companies
+  - name: Airbnb
+    slug: airbnb
+    ats: greenhouse
+
+  - name: Coinbase
+    slug: coinbase
+    ats: greenhouse
+
+  - name: Discord
+    slug: discord
+    ats: greenhouse
+
+  - name: Figma
+    slug: figma
+    ats: greenhouse
+
+  - name: Notion
+    slug: notion
+    ats: greenhouse
+
+  - name: Stripe
+    slug: stripe
+    ats: greenhouse
+
+  - name: Ramp
+    slug: ramp
+    ats: greenhouse
+
+  - name: Plaid
+    slug: plaid
+    ats: greenhouse
+
+  - name: Databricks
+    slug: databricks
+    ats: greenhouse
+
+  - name: Scale AI
+    slug: scaleai
+    ats: greenhouse
